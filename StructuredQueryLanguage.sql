@@ -107,6 +107,7 @@ truncate table emp;
      
         -- grant
         grant select,insert,update on sqlcomplete.emp to  'hemanth';
+		grant all on sqlcomplete.employ to 'hemanth';
        
        -- revoke
         revoke update on sqlcomplete.emp from 'hemanth';
