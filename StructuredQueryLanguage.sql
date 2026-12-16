@@ -221,11 +221,16 @@ insert into student(sname,address) values('priyankakonakalla','hyderabad');
 
 -- datatypes
 
-create table studentdetails(sid int,age tinyint,fee decimal,marks float,name varchar(45),collegeName char(45),remarks text,doj datetime,AttendedExam boolean);
+create table studentdetails(sid int,age tinyint,fee decimal,marks float,name char(20),clg_name varchar(45),address text,doj datetime,attendence boolean);
 
 select * from studentdetails;
 
-insert into studentdetails values(1,29,35000.78,78.5,'hemanthkumarkonakalla','Aditya University',"good at studies",'2018-06-17 09:34:54',true);
+insert into studentdetails values(1,31,35356.78,78.5,'hemanth','aditya university','surampalem kakinada district','2018-08-12 09:45:45',true);
+insert into studentdetails values(2,27,35356.78,88.5,'kumar','aditya university','surampalem kakinada district','2017-10-15 10:45:59',true);
+insert into studentdetails values(3,25,35356.78,98.5,'vikram','aditya university','surampalem kakinada district','2015-03-11 08:45:55',true);
+insert into studentdetails values(4,29,35356.78,68.5,'varaprasad','aditya university','surampalem kakinada district','2018-11-02 01:15:05',true);
+insert into studentdetails values(5,30,35356.78,58.5,'nikhil','aditya university','surampalem kakinada district','2018-05-25 11:30:21',true);
+insert into studentdetails values(6,26,35356.78,79.5,'virat','aditya university','surampalem kakinada district','2018-12-12 10:45:45',true);
 
 -- where 
 
@@ -234,13 +239,12 @@ select * from emp where ename='hemanthkumarkonakalla';
 
 -- between and not between
 
-select * from emp;
+select * from studentdetails;
 
-select * from emp where salary between 50000 and 100000;
+select * from studentdetails  where doj between '2018-05-25 09:45:45' and '2018-12-12 10:45:45';
 
 
-select * from emp where salary not between 50000 and 100000;
-
+select * from studentdetails where doj not between '2018-05-25 09:45:45' and '2018-12-12 10:45:45';
 
 -- IN and NOTIN
 
@@ -251,14 +255,22 @@ select * from emp where salary not in(55000,95000,60000);
 
 -- LIKE And NOTLIKE
 
-select * from emp;
-
 select * from emp where ename like 'h%';
-select * from emp where ename like '%d';
 
-select * from emp where ename like 'a_a_d';
+select * from emp where ename like '%a';
+
 
 select * from emp where ename not like 'h%';
+
+select * from emp where ename not like '%a';
+
+
+select * from emp where ename like '%man%';
+
+
+select * from emp where ename like 'r_m';
+
+select * from emp where ename not like 'h_m_n_h';
 
 
 -- ORDER BY
