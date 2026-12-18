@@ -555,3 +555,13 @@ Difference between UNION and UNIONALL ?
     and I immediately look at the type and key columns. If type shows ALL and key is NULL, 
     I know it's performing a full table scan. then i create a B-Tree index on the filtering columns and
     re-run EXPLAIN to ensure the query is optimized and the row count drops.
+
+
+32]Explain database transaction ?
+
+    A SQL Transaction is a single unit of work made up of one or more SQL operations that must either all succeed completely or all fail together.
+    for an example:Think of a transaction like a bank transfer: moving 500 from Account A to Account B involves two steps—deducting 500 from Account A and adding      500 to Account B. A transaction guarantees that you never end up in a situation where money leaves Account A without arriving in Account B.
+
+    BEGIN TRANSACTION (or START TRANSACTION): Marks the starting point of a transaction block.
+    COMMIT: Saves all changes made during the transaction permanently to the database.
+    ROLLBACK: Undoes all changes made since the transaction started, returning the database to its previous safe state.
