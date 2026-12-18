@@ -528,6 +528,25 @@ select * from dept;
 
 
 
+-- Database Transaction
+
+	create table accounts(AccountId int,AccountName varchar(45),Money float);
+    
+    select * from accounts;
+    
+    insert into accounts values(9087,'chinni',4500);
+    
+    
+    set sql_safe_updates=0;
+
+    START TRANSACTION;
+    
+    update accounts set Money=Money-1000 where AccountId=3456;
+    
+    update accounts set Money=Money+1000 where AccountId=9087;
+    
+    COMMIT;
+
 -- frequently asked sql questions in interview
 
 -- 1]Find the 2nd Highest Salary
