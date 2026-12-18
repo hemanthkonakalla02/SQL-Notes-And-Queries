@@ -560,7 +560,9 @@ Difference between UNION and UNIONALL ?
 32]Explain database transaction ?
 
     A SQL Transaction is a single unit of work made up of one or more SQL operations that must either all succeed completely or all fail together.
-    for an example:Think of a transaction like a bank transfer: moving 500 from Account A to Account B involves two steps—deducting 500 from Account A and adding      500 to Account B. A transaction guarantees that you never end up in a situation where money leaves Account A without arriving in Account B.
+    for an example:Think of a transaction like a bank transfer: moving 500 from Account A to Account B involves two steps—deducting 500 from Account A 
+    and adding 500 to Account B. 
+    A transaction guarantees that you never end up in a situation where money leaves Account A without arriving in Account B.
 
     BEGIN TRANSACTION (or START TRANSACTION): Marks the starting point of a transaction block.
     COMMIT: Saves all changes made during the transaction permanently to the database.
